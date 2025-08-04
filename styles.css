@@ -1,0 +1,129 @@
+body {
+    font-family: 'Georgia', serif;
+    background: #fefaf6;
+    color: #3e2c27;
+    margin: 0;
+    padding: 1rem;
+  }
+  
+  main {
+    max-width: 600px;
+    margin: auto;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #8b5e3c;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    background: #d9b99b;
+    color: #3e2c27;
+    border: none;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #c7a589;
+  }
+  
+  .book-card {
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+  }
+  
+  .book-card p {
+    margin: 0.25rem 0;
+  }
+  
+  @media (max-width: 500px) {
+    input, button {
+      width: 100%;
+    }
+  }
+  .book-card {
+    background: #fef6f0;
+    padding: 1em;
+    margin: 0.5em 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  button {
+    background: #d88c5e;
+    color: white;
+    border: none;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #c97a4b;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+    font-family: 'Georgia', serif;
+    background-color: #fff8f2;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid #e6dcd2;
+  }
+  
+  th {
+    background-color: #f4e3d7;
+    font-weight: bold;
+  }
+  
+  tr:hover {
+    background-color: #fdf4ee;
+  }
+  
+  button.delete-book {
+    background-color: #d67a5e;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button.delete-book:hover {
+    background-color: #ba6148;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #f4e3d7;
+    color: #6b4c3b;
+    font-family: 'Georgia', serif;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+    border-top: 1px solid #d9b99b;
+  }
+  
